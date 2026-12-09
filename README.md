@@ -1,27 +1,12 @@
-<div id="header" align="center">  
 
+<p align="center"
 
-
-
-![1hkrpi](https://github.com/user-attachments/assets/6f6ed137-386a-4ae2-9923-1ba0e15dec83)
-
-
-
-
-
-<img width="540" height="270" alt="tumblr_f4f6c8837132708c842475023a5069ac_bd9e115b_540" src="https://github.com/littlepatient/littlepatient/blob/425c9e91a9957c94179ef6c659d79c25ee8a7cb3/619033911260617387.jpeg" />
-
-　◌　 ̟　💤　˖　　˙　ᶻ　　 ̟　　﹢　˙   ̟̟
- 
-
-𝓔𝓽𝓱𝓮𝓻 / 𝓪𝓷𝔂 𝓹𝓻𝓸𝓷𝓸𝓾𝓷𝓬𝓮𝓼, 𝓭𝓸𝓬𝓽𝓸𝓻𝓼𝓮𝔁𝓾𝓪𝓵
-
-𝓴𝓲𝓷𝓷𝓼:Mimi(psychocuties), Aether(genshin impact), Milk(sanrio) 
-
-𝓷𝓮𝓮𝓭𝓲𝓷𝓰 𝓯𝓸𝓻 𝓭𝓻.𝓜𝓪𝓼𝓪𝓬𝓻𝓲𝓴/𝓓𝓸𝓽𝓽𝓸𝓻𝓮 𝓴𝓲𝓷𝓷𝓲𝓮. . 
-
-
-more info in my tgc info.! 
-
-
-⊹ ︶⏝⭒  ⊹  ⭒⏝︶ ⊹
+![](https://komarev.com/ghpvc/?username=littlepatient&color=FF82BE&label=INJECTION.COUNTER)
+<table align="center">
+<td width="545">
+<p align="center"
+     
+     ✚. ݁₊ᥰρᥙʙᥱᴛ, я Эɸᥙρ/Дᥙᥲнᥲ, ρᥲɜρᥱɯᥲю ᥙᥴᥰ᧐᧘ьɜ᧐ʙᥲᴛь ᧘юδыᥱ ᥰρ᧐ɜʙᥙщᥲ ദ്ദി(ꐦㅍ _҂ㅍ)໒꒱º↝¢ιѕ gιяℓ ѕнє/нєя σηℓу!! 16 у.σ. мιησя! ᧘юδ᧘ю ᥴʙ᧐ᥙх δ᧘ᥙɜκᥙх дρуɜьяɯᥱκ Сᥲʙ᧐чκᥲ Сᥲɯу ᥙ Жᥱню ^_^  ʙ ᥙнɸ᧐ δ᧐᧘ьɯᥱ ᥙнɸы, ɜᥲх᧐дᥙᴛᥱ ᴛудᥲ!!˖ . ݁✚
+     
+<img width="545" height="358" alt="persona5-goro-akechi" src="https://github.com/littlepatient/littlepatient/blob/96621bf02a24895ae8268379245283c77ac7335c/IMG_0fba991c-7b48-41f2-8dbd-ce43e273495c.gif" />
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
